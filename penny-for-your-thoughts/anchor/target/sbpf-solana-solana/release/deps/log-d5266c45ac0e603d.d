@@ -1,0 +1,10 @@
+/Users/0xjustuzair/Desktop/Learning/Solana/program-JustUzair/penny-for-your-thoughts/anchor/target/sbpf-solana-solana/release/deps/liblog-d5266c45ac0e603d.rmeta: /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/lib.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/macros.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/serde.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/__private_api.rs
+
+/Users/0xjustuzair/Desktop/Learning/Solana/program-JustUzair/penny-for-your-thoughts/anchor/target/sbpf-solana-solana/release/deps/liblog-d5266c45ac0e603d.rlib: /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/lib.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/macros.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/serde.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/__private_api.rs
+
+/Users/0xjustuzair/Desktop/Learning/Solana/program-JustUzair/penny-for-your-thoughts/anchor/target/sbpf-solana-solana/release/deps/log-d5266c45ac0e603d.d: /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/lib.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/macros.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/serde.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/__private_api.rs
+
+/Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/lib.rs:
+/Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/macros.rs:
+/Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/serde.rs:
+/Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/log-0.4.27/src/__private_api.rs:

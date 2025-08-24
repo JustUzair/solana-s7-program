@@ -1,0 +1,10 @@
+/Users/0xjustuzair/Desktop/Learning/Solana/program-JustUzair/penny-for-your-thoughts/anchor/target/sbpf-solana-solana/release/deps/libthiserror-8ad3f69fa4337b02.rmeta: /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/lib.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/aserror.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/display.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/provide.rs
+
+/Users/0xjustuzair/Desktop/Learning/Solana/program-JustUzair/penny-for-your-thoughts/anchor/target/sbpf-solana-solana/release/deps/libthiserror-8ad3f69fa4337b02.rlib: /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/lib.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/aserror.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/display.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/provide.rs
+
+/Users/0xjustuzair/Desktop/Learning/Solana/program-JustUzair/penny-for-your-thoughts/anchor/target/sbpf-solana-solana/release/deps/thiserror-8ad3f69fa4337b02.d: /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/lib.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/aserror.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/display.rs /Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/provide.rs
+
+/Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/lib.rs:
+/Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/aserror.rs:
+/Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/display.rs:
+/Users/0xjustuzair/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-1.0.69/src/provide.rs:
