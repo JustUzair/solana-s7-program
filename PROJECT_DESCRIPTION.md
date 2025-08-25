@@ -1,6 +1,6 @@
 # Penny For Your Thoughts (PFYT)
 
-**Deployed Frontend URL:** [https://pfyt-frontend.vercel.app](https://pfyt-frontend.vercel.app)
+**Deployed Frontend URL:** [https://pfyt.vercel.app/](https://pfyt.vercel.app/)
 
 > Note: Sometimes the frontend interaction runs into double-spending issue, in such cases refreshing the program works
 
