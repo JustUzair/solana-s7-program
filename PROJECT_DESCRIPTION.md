@@ -3,8 +3,9 @@
 **Deployed Frontend URL:** [https://pfyt-frontend.vercel.app](https://pfyt-frontend.vercel.app)
 
 > Note: Sometimes the frontend interaction runs into double-spending issue, in such cases refreshing the program works
-> **Solana Program ID:**
-> Devnet: [`7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N`](https://explorer.solana.com/address/7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N?cluster=devnet)
+
+**Solana Program ID:**
+Devnet: [`7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N`](https://explorer.solana.com/address/7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N?cluster=devnet)
 
 ---
 
