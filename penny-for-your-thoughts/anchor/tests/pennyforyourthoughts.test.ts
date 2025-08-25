@@ -115,7 +115,7 @@ describe('penny-for-your-thoughts', () => {
       await checkNote(program, note_pkey, bob.publicKey, title_bob1, content_bob1, 1, 0, note_bump)
       await checkReaction(program, reaction_pkey, alice.publicKey, note_pkey, reaction_bump)
     })
-    it('SAD_CASE :: should not be able to like the same tweet twice twice', async () => {
+    it('SAD_CASE :: should not be able to like the same tweet twice', async () => {
       const [note_pkey, note_bump] = getNoteAddress(title_bob1, bob.publicKey, program.programId)
       const [reaction_pkey, reaction_bump] = getReactionAddress(alice.publicKey, note_pkey, program.programId)
 

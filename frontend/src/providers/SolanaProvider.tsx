@@ -22,7 +22,7 @@ interface WalletContextProviderProps {
 const WalletContextProvider: React.FC<WalletContextProviderProps> = ({
   children,
 }) => {
-  const network = WalletAdapterNetwork.Testnet;
+  const network = WalletAdapterNetwork.Devnet;
   const endpoint = useMemo(
     () => process.env.NEXT_PUBLIC_SOLANA_RPC || clusterApiUrl(network),
     [network]

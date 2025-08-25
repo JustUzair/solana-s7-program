@@ -188,7 +188,10 @@ export async function createNote(
         treasury: TREASURY_ID,
         systemProgram: web3.SystemProgram.programId,
       })
-      .rpc();
+      .rpc({
+        preflightCommitment: "finalized",
+        commitment: "confirmed",
+      });
 
     console.log("Note created successfully:", tx);
     return tx;
@@ -219,7 +222,10 @@ export async function likeNote(
         noteReaction: reactionPda,
         systemProgram: web3.SystemProgram.programId,
       })
-      .rpc();
+      .rpc({
+        preflightCommitment: "finalized",
+        commitment: "confirmed",
+      });
 
     return tx;
   } catch (error: any) {
@@ -249,7 +255,10 @@ export async function dislikeNote(
         noteReaction: reactionPda,
         systemProgram: web3.SystemProgram.programId,
       })
-      .rpc();
+      .rpc({
+        preflightCommitment: "finalized",
+        commitment: "confirmed",
+      });
 
     return tx;
   } catch (error: any) {
@@ -277,7 +286,10 @@ export async function deleteNote(
         note: notePk,
         systemProgram: web3.SystemProgram.programId,
       })
-      .rpc({ commitment: "confirmed" });
+      .rpc({
+        preflightCommitment: "finalized",
+        commitment: "confirmed",
+      });
 
     return tx;
   } catch (error: any) {
