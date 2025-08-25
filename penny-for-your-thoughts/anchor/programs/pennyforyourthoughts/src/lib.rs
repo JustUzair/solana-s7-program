@@ -6,7 +6,7 @@ pub mod errors;
 pub mod instructions;
 pub mod states;
 
-declare_id!("5erZghJAvf78S3pQBzwkaa5GH1C8gnuBBwtx4cxQJdfn");
+declare_id!("7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N");
 
 #[program]
 pub mod pennyforyourthoughts {

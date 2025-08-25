@@ -6,7 +6,10 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-pennyforyourthoughts = "5erZghJAvf78S3pQBzwkaa5GH1C8gnuBBwtx4cxQJdfn"
+pennyforyourthoughts = "7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N"
+
+[programs.testnet]
+pennyforyourthoughts = "7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N"
 
 [registry]
 url = "https://api.apr.dev"

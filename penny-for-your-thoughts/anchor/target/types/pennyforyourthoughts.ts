@@ -5,7 +5,7 @@
  * IDL can be found at `target/idl/pennyforyourthoughts.json`.
  */
 export type Pennyforyourthoughts = {
-  "address": "5erZghJAvf78S3pQBzwkaa5GH1C8gnuBBwtx4cxQJdfn",
+  "address": "7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N",
   "metadata": {
     "name": "pennyforyourthoughts",
     "version": "0.1.0",
