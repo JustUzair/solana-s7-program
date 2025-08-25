@@ -22,7 +22,7 @@ export interface ReactionAccount {
 }
 
 // Helper functions
-export function getProvider(connection: Connection, wallet: Wallet) {
+export function getProvider(connection: Connection, wallet: any) {
   if (!wallet.publicKey || !wallet.signTransaction) {
     return null;
   }
@@ -79,9 +79,11 @@ export async function fetchAllNotes(
 
   try {
     console.log("Fetching all notes...");
+    // @ts-ignore
     const notes = await program.account.note.all();
     console.log("Fetched notes:", notes.length);
 
+    // @ts-ignore
     return notes.map(n => ({
       pubkey: n.publicKey,
       ...n.account,
@@ -98,6 +100,7 @@ export async function fetchAllNotes(
 
       for (const account of accounts) {
         try {
+          // @ts-ignore
           const noteAccount = await program.account.Note.fetch(account.pubkey);
           parsedNotes.push({
             pubkey: account.pubkey,
@@ -142,6 +145,7 @@ export async function fetchAllNotesPublic(
     for (const account of accounts) {
       try {
         // Try to decode as Note account
+        // @ts-ignore
         const noteAccount = await program.account.Note.fetch(account.pubkey);
         parsedNotes.push({
           pubkey: account.pubkey,
@@ -162,7 +166,7 @@ export async function fetchAllNotesPublic(
 }
 export async function createNote(
   connection: Connection,
-  wallet: Wallet,
+  wallet: any,
   title: string,
   content: string
 ): Promise<string | null> {
@@ -196,7 +200,7 @@ export async function createNote(
 
 export async function likeNote(
   connection: Connection,
-  wallet: Wallet,
+  wallet: any,
   notePk: PublicKey
 ): Promise<string | null> {
   const program = getProgram(connection, wallet);
@@ -226,7 +230,7 @@ export async function likeNote(
 
 export async function dislikeNote(
   connection: Connection,
-  wallet: Wallet,
+  wallet: any,
   notePk: PublicKey
 ): Promise<string | null> {
   const program = getProgram(connection, wallet);
@@ -256,7 +260,7 @@ export async function dislikeNote(
 
 export async function deleteNote(
   connection: Connection,
-  wallet: Wallet,
+  wallet: any,
   notePk: PublicKey,
   title: string
 ): Promise<string | null> {

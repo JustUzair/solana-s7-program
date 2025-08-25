@@ -1,6 +1,5 @@
 "use client";
 import { useState, useEffect } from "react";
-import { usePfyt } from "@/lib/pfytClient";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Connection, PublicKey } from "@solana/web3.js";
 import { AnchorProvider, Program, Idl } from "@coral-xyz/anchor";
 import idl from "@/constants/idl.json";

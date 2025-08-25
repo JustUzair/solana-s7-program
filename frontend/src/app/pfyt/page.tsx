@@ -6,7 +6,7 @@ import { fetchAllNotesPublic } from "@/lib/pfytPublicHelpers"; // Import the new
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { useWallet, useConnection } from "@solana/wallet-adapter-react";
-import { PublicKey, BN } from "@solana/web3.js";
+import { PublicKey } from "@solana/web3.js";
 import toast from "react-hot-toast";
 
 export default function PFYTPage() {
