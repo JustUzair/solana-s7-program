@@ -204,4 +204,3 @@ anchor test
 
 - This project was structured with **two separate environments** (frontend + on-chain program).
 - Deployment is slightly more complex because the **frontend and Anchor program are independent repos** inside the same root directory.
-- The dApp demonstrates **core Solana concepts**: PDA derivation, account ownership enforcement, and state persistence.
