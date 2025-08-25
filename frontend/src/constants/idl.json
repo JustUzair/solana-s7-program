@@ -1,0 +1,331 @@
+{
+  "address": "7GUqEpNyGuyNXBJv4hu6QwWe2NrqiWqYBtXFCzeAS66N",
+  "metadata": {
+    "name": "pennyforyourthoughts",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Created with Anchor"
+  },
+  "instructions": [
+    {
+      "name": "dislike_note",
+      "discriminator": [59, 150, 8, 183, 138, 176, 204, 243],
+      "accounts": [
+        {
+          "name": "reaction_author",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "note",
+          "writable": true
+        },
+        {
+          "name": "note_reaction",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": []
+              },
+              {
+                "kind": "const",
+                "value": [
+                  78, 79, 84, 69, 95, 82, 69, 65, 67, 84, 73, 79, 78, 95, 83,
+                  69, 69, 68
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "reaction_author"
+              },
+              {
+                "kind": "account",
+                "path": "note"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "initialize",
+      "discriminator": [175, 175, 109, 31, 13, 152, 155, 237],
+      "accounts": [
+        {
+          "name": "note_authority",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "note",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": []
+              },
+              {
+                "kind": "arg",
+                "path": "title"
+              },
+              {
+                "kind": "const",
+                "value": [78, 79, 84, 69, 95, 83, 69, 69, 68]
+              },
+              {
+                "kind": "account",
+                "path": "note_authority"
+              }
+            ]
+          }
+        },
+        {
+          "name": "treasury",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "title",
+          "type": "string"
+        },
+        {
+          "name": "content",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "like_note",
+      "discriminator": [86, 13, 211, 141, 221, 207, 142, 37],
+      "accounts": [
+        {
+          "name": "reaction_author",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "note",
+          "writable": true
+        },
+        {
+          "name": "note_reaction",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": []
+              },
+              {
+                "kind": "const",
+                "value": [
+                  78, 79, 84, 69, 95, 82, 69, 65, 67, 84, 73, 79, 78, 95, 83,
+                  69, 69, 68
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "reaction_author"
+              },
+              {
+                "kind": "account",
+                "path": "note"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "remove_note",
+      "discriminator": [89, 77, 60, 97, 240, 231, 241, 179],
+      "accounts": [
+        {
+          "name": "note_authority",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "note",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": []
+              },
+              {
+                "kind": "arg",
+                "path": "title"
+              },
+              {
+                "kind": "const",
+                "value": [78, 79, 84, 69, 95, 83, 69, 69, 68]
+              },
+              {
+                "kind": "account",
+                "path": "note_authority"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Note",
+      "discriminator": [203, 75, 252, 196, 81, 210, 122, 126]
+    },
+    {
+      "name": "Reaction",
+      "discriminator": [226, 61, 100, 191, 223, 221, 142, 139]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "TitleTooLong",
+      "msg": "Cannot initialize, title too long"
+    },
+    {
+      "code": 6001,
+      "name": "ContentTooLong",
+      "msg": "Cannot initialize, content too long"
+    },
+    {
+      "code": 6002,
+      "name": "MaxLikesReached",
+      "msg": "Maximum number of Likes Reached"
+    },
+    {
+      "code": 6003,
+      "name": "MaxDislikesReached",
+      "msg": "Maximum number of Dislikes Reached"
+    },
+    {
+      "code": 6004,
+      "name": "MinLikesReached",
+      "msg": "Minimum number of Likes Reached"
+    },
+    {
+      "code": 6005,
+      "name": "MinDislikesReached",
+      "msg": "Minimum number of Dislikes Reached"
+    },
+    {
+      "code": 6006,
+      "name": "NotEnoughLamportsToPostNote",
+      "msg": "Not enough lamports sent"
+    },
+    {
+      "code": 6007,
+      "name": "InvalidTreasury",
+      "msg": "Invalid Treasury"
+    }
+  ],
+  "types": [
+    {
+      "name": "Note",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "note_author",
+            "type": "pubkey"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "content",
+            "type": "string"
+          },
+          {
+            "name": "likes",
+            "type": "u64"
+          },
+          {
+            "name": "dislikes",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Reaction",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "reaction_author",
+            "type": "pubkey"
+          },
+          {
+            "name": "parent_note",
+            "type": "pubkey"
+          },
+          {
+            "name": "reaction",
+            "type": {
+              "defined": {
+                "name": "ReactionType"
+              }
+            }
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ReactionType",
+      "type": {
+        "kind": "enum",
+        "variants": [
+          {
+            "name": "Like"
+          },
+          {
+            "name": "Dislike"
+          }
+        ]
+      }
+    }
+  ]
+}
